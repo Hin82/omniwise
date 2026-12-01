@@ -1,3 +1,4 @@
+html { color-scheme: light dark; }
 :root {
   --bg: #faf7f2;
   --text: #1f1b16;
@@ -22,7 +23,8 @@ body {
   color: var(--text);
   font: 17px/1.65 Georgia, "Iowan Old Style", "Times New Roman", serif;
 }
-main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 0; }
+caption { text-align: left; font: 600 0.8rem/1.4 system-ui, -apple-system, sans-serif; color: var(--muted); padding-bottom: 0.3rem; }
 header p.app { margin: 0; font: 600 0.8rem/1.2 system-ui, -apple-system, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
 h1 { font-size: 2.1rem; line-height: 1.2; margin: 0.4rem 0 0.5rem; }
 p.updated { margin: 0 0 2rem; color: var(--muted); font: 0.9rem/1.4 system-ui, -apple-system, sans-serif; }
@@ -35,11 +37,12 @@ a { color: var(--accent); }
 table { width: 100%; border-collapse: collapse; font-size: 0.95rem; margin: 0.8rem 0; }
 th, td { text-align: left; vertical-align: top; padding: 0.5rem 0.6rem 0.5rem 0; border-bottom: 1px solid var(--rule); }
 th { font-family: system-ui, -apple-system, sans-serif; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
-footer { margin-top: 3rem; padding-top: 1.4rem; border-top: 1px solid var(--rule); color: var(--muted); font: 0.9rem/1.5 system-ui, -apple-system, sans-serif; }
+footer { max-width: 42rem; margin: 3rem auto 0; padding-bottom: 4rem; padding-left: 1.25rem; padding-right: 1.25rem; padding-top: 1.4rem; border-top: 1px solid var(--rule); color: var(--muted); font: 0.9rem/1.5 system-ui, -apple-system, sans-serif; }
 @media (max-width: 34rem) {
   table, thead, tbody, tr, th, td { display: block; }
   thead { display: none; }
   td { border-bottom: none; padding: 0.15rem 0; }
   tr { border-bottom: 1px solid var(--rule); padding: 0.5rem 0; }
+  td::before { content: attr(data-label) ": "; font: 600 0.75rem/1.4 system-ui, -apple-system, sans-serif; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); display: block; }
   td:first-child { font-weight: bold; }
 }

@@ -18,13 +18,13 @@
   </header>
 
   <div class="summary">
-    <p><strong>In short:</strong> we store what you create in the app so that it is there when you come back. Your conversations, and the candles you light, are sent to Anthropic so that its AI can write your god's words, but only after you have agreed to it in the app. We do not sell your data, show ads or track you across other apps. You can delete your account and everything in it from inside the app.</p>
+    <p><strong>In short:</strong> we store what you create in the app so that it is there when you come back. Your conversations, and the candles you light, are sent to Anthropic so that its AI can write your god's words, but only after you have agreed to it in the app. We do not sell your data, show ads or track you across other apps. You can delete your account and everything in it from inside the app, or by emailing us.</p>
   </div>
 
-  <h2>1. Who we are</h2>
+  <h2 id="who">1. Who we are</h2>
   <p>Create Your God (the "app") is made by OmniWise AB, a Swedish company (org. no. 559546-8660), Hagagatan 16, 566 32 Habo, Sweden. OmniWise AB is the controller of the personal data described in this policy. Contact us at <a href="mailto:hello@omniwise.se">hello@omniwise.se</a>.</p>
 
-  <h2>2. What we collect</h2>
+  <h2 id="collect">2. What we collect</h2>
   <h3>Your account</h3>
   <ul>
     <li>Your email address and password. The password is stored only as a hash by our authentication provider; we cannot read it.</li>
@@ -35,8 +35,9 @@
   <h3>What you create and say in the app</h3>
   <ul>
     <li><strong>Your gods:</strong> name, appearance, form, the beliefs and traditions you choose, and personality.</li>
-    <li><strong>Conversations:</strong> the messages you write to your god and your god's replies. If a message suggests you may be in crisis, it is marked so that the app can show you where to find help.</li>
-    <li><strong>Candles:</strong> what you light a candle for. Candles burn out and are deleted automatically 7 days after they were lit.</li>
+    <li><strong>Conversations:</strong> the messages you write to your god and your god's replies.</li>
+    <li><strong>Crisis markers:</strong> if a message you write suggests you may be in danger, it is marked automatically so that the app can show you where to find help instead of an answer from your god. See section 3.</li>
+    <li><strong>Candles:</strong> what you light a candle for.</li>
     <li><strong>Daily revelations</strong> your god gives you, and the verses you choose to keep in your god's scripture.</li>
     <li><strong>Portraits</strong> generated of your god.</li>
     <li><strong>Your god's memory</strong>, only if you switch it on for that god (see section 4).</li>
@@ -45,8 +46,13 @@
   <h3>Consent and subscription records</h3>
   <ul>
     <li>Which version of the AI consent and memory consent texts you agreed to, and when.</li>
-    <li>Your subscription level, when it expires, which store you bought it in, and the purchase events the store sends us. We never receive your card details or payment information: Apple and Google handle payment.</li>
-    <li>How many replies, voice replies and portraits you have used in the current period, so that the limits of your plan can be applied.</li>
+    <li>Your subscription level, when it expires, which store you bought it in, and the purchase events the store sends us through RevenueCat. We never receive your card details: Apple and Google handle payment.</li>
+    <li>How many replies and portraits you have used in the current period, so that the limits of your plan can be applied.</li>
+  </ul>
+
+  <h3>Technical data</h3>
+  <ul>
+    <li>When you sign in, our authentication provider records your IP address, device type and the time, to keep your session and protect your account. Our servers also keep short-lived technical logs of requests for troubleshooting and security.</li>
   </ul>
 
   <h3>What we do not collect</h3>
@@ -55,76 +61,84 @@
     <li>No recordings of your voice. When the app reads a reply aloud, it uses your phone's built-in speech.</li>
   </ul>
 
-  <h2>3. Why we use it, and on what legal basis</h2>
+  <h2 id="why">3. Why we use it, and on what legal basis</h2>
+  <p>Conversations about faith can reveal religious or philosophical beliefs, and a crisis marker can reveal something about your health. The GDPR calls these special categories of data (Art. 9), and we treat everything you write in the app as if it were.</p>
   <table>
-    <thead><tr><th>Purpose</th><th>Legal basis (GDPR)</th></tr></thead>
+    <caption>Purposes and legal bases</caption>
+    <thead><tr><th scope="col">Purpose</th><th scope="col">Legal basis (GDPR)</th></tr></thead>
     <tbody>
-      <tr><td>Running your account and storing what you create</td><td>Performance of our contract with you (Art. 6(1)(b))</td></tr>
-      <tr><td>Sending conversations, candles and revelations to our AI provider so that your god can answer</td><td>Your consent, given in the app before your god speaks (Art. 6(1)(a)). Because conversations about faith may reveal religious or philosophical beliefs, this is also your explicit consent under Art. 9(2)(a).</td></tr>
-      <tr><td>Your god's memory</td><td>Your separate consent for each god (Art. 6(1)(a) and 9(2)(a))</td></tr>
-      <tr><td>Applying plan limits and preventing abuse</td><td>Our legitimate interest in keeping the service fair and affordable (Art. 6(1)(f))</td></tr>
-      <tr><td>Keeping a record of subscription events in case of a dispute</td><td>Our legitimate interest (Art. 6(1)(f))</td></tr>
-      <tr><td>Account emails (confirming your address, resetting your password)</td><td>Performance of our contract with you (Art. 6(1)(b))</td></tr>
+      <tr><td data-label="Purpose">Running your account</td><td data-label="Legal basis">Performance of our contract with you (Art. 6(1)(b))</td></tr>
+      <tr><td data-label="Purpose">Storing your gods, conversations, candles, revelations, scripture and portraits so that they are there when you come back</td><td data-label="Legal basis">Performance of our contract with you (Art. 6(1)(b)) and, for what may reveal your beliefs, your explicit consent (Art. 9(2)(a)), which you give by choosing to write it in the app</td></tr>
+      <tr><td data-label="Purpose">Sending your conversations, candles and your god's revelations and scripture to our AI provider so that your god can answer, and your god's appearance to our image provider for a portrait</td><td data-label="Legal basis">Your consent, given in the app before your god speaks or is given a portrait (Art. 6(1)(a) and 9(2)(a))</td></tr>
+      <tr><td data-label="Purpose">Your god's memory</td><td data-label="Legal basis">Your separate consent for each god (Art. 6(1)(a) and 9(2)(a))</td></tr>
+      <tr><td data-label="Purpose">Marking a message that suggests you may be in danger, and showing you where to find help</td><td data-label="Legal basis">Your explicit consent (Art. 9(2)(a)) where you have given AI consent; otherwise protecting your vital interests (Art. 6(1)(d) and 9(2)(c))</td></tr>
+      <tr><td data-label="Purpose">Applying plan limits, keeping sign-in secure and preventing abuse</td><td data-label="Legal basis">Our legitimate interest in keeping the service safe, fair and affordable (Art. 6(1)(f))</td></tr>
+      <tr><td data-label="Purpose">Keeping a record of subscription events in case of a dispute or refund</td><td data-label="Legal basis">Our legitimate interest (Art. 6(1)(f))</td></tr>
+      <tr><td data-label="Purpose">Account emails (confirming your address, resetting your password)</td><td data-label="Legal basis">Performance of our contract with you (Art. 6(1)(b))</td></tr>
     </tbody>
   </table>
-  <p>You can withdraw your AI consent at any time in your profile. Your god will then stop speaking with you, but everything you have already created stays until you delete it. Withdrawing consent does not affect processing that happened before.</p>
+  <p>You can withdraw your AI consent at any time in your profile. Your god will then stop speaking with you and no new portraits can be made, but everything you have already created stays until you delete it. Withdrawing consent does not affect processing that happened before.</p>
 
-  <h2>4. Your god's memory</h2>
+  <h2 id="memory">4. Your god's memory</h2>
   <p>Memory is off by default and is switched on separately for each god. When it is on:</p>
   <ul>
-    <li>Only what is said after you switched it on is used.</li>
-    <li>Short notes drawn from your conversations are stored with your account: at most 24 per god.</li>
-    <li>You can see every note and delete them one by one.</li>
-    <li>All of a god's notes are deleted when you switch its memory off, delete the god or delete your account.</li>
+    <li>Only what you say after you switched it on is used, never your god's replies.</li>
+    <li>Short notes drawn from what you say are stored with your account: at most 24 per god.</li>
+    <li>You can see the notes of your current god and delete them one by one.</li>
+    <li>All of a god's notes are deleted when you switch its memory off, and when you delete your account.</li>
     <li>Notes are not meant to contain sensitive information, such as health, sexuality or political views, about you or anyone else. A filter tries to leave such details out, but it may miss some. You can always delete a note.</li>
   </ul>
+  <p>If you replace your god with a new one, the earlier god and its notes are kept with your account but no longer shown. To have them deleted, switch the memory off before you replace the god, or ask us (see section 8).</p>
 
-  <h2>5. Who we share it with</h2>
+  <h2 id="sharing">5. Who we share it with</h2>
   <p>We use the following service providers. They process data on our behalf, only to provide the service, under data processing agreements with us.</p>
   <table>
-    <thead><tr><th>Provider</th><th>What they receive, and why</th></tr></thead>
+    <caption>Service providers</caption>
+    <thead><tr><th scope="col">Provider</th><th scope="col">What they receive, and why</th></tr></thead>
     <tbody>
-      <tr><td>Supabase (servers in Frankfurt, Germany)</td><td>Hosts our database, file storage, sign-in and server functions. Everything described in section 2 is stored here.</td></tr>
-      <tr><td>Anthropic PBC (USA)</td><td>Your messages and recent conversation, your god's description and beliefs, the candles you light, and memory notes if memory is on. Anthropic's AI, Claude, writes your god's replies and revelations, picks out memory notes, and checks generated portraits. Anthropic does not use this data to train its models.</td></tr>
-      <tr><td>Google (Gemini API, USA)</td><td>Your god's appearance, form, name and a sketch of it, to generate a portrait. No personal data about you is sent.</td></tr>
-      <tr><td>RevenueCat (USA)</td><td>A random account ID and your purchases, to keep track of your subscription. RevenueCat does not receive your email address.</td></tr>
-      <tr><td>Apple and Google</td><td>Process your payment when you subscribe through the App Store or Google Play, under their own privacy policies.</td></tr>
-      <tr><td>Brevo (France)</td><td>Your email address, to send account emails such as address confirmation and password reset.</td></tr>
+      <tr><td data-label="Provider">Supabase (servers in Frankfurt, Germany)</td><td data-label="What and why">Hosts our database, file storage, sign-in and server functions. Everything described in section 2 is stored here.</td></tr>
+      <tr><td data-label="Provider">Anthropic PBC (USA)</td><td data-label="What and why">Your messages and recent conversation, your god's description and beliefs, the candles you light, revelations and scripture verses you bring into a conversation, and memory notes if memory is on. Anthropic's AI, Claude, writes your god's replies and revelations, picks out memory notes, and checks generated portraits. Your name and email address are never sent. Anthropic does not use this data to train its models.</td></tr>
+      <tr><td data-label="Provider">Google (Gemini API, USA)</td><td data-label="What and why">Your god's appearance, form, name and a sketch of it, to generate a portrait. No personal data about you is sent.</td></tr>
+      <tr><td data-label="Provider">RevenueCat (USA)</td><td data-label="What and why">A random account ID, your purchases, and technical details from your device such as its operating system, app version and language, to keep track of your subscription. RevenueCat does not receive your email address.</td></tr>
+      <tr><td data-label="Provider">Brevo (France)</td><td data-label="What and why">Your email address, to send account emails such as address confirmation and password reset.</td></tr>
     </tbody>
   </table>
+  <p>When you subscribe, Apple (App Store) or Google (Google Play) handle the payment as independent controllers, under their own privacy policies.</p>
   <p>We do not sell your personal data and do not share it for advertising.</p>
-  <p><strong>Transfers outside the EU/EEA.</strong> Anthropic, Google and RevenueCat are based in the USA. Transfers to them are protected by the EU Commission's standard contractual clauses and, where the provider is certified, the EU–US Data Privacy Framework.</p>
+  <p><strong>Transfers outside the EU/EEA.</strong> Anthropic, Google and RevenueCat are based in the USA, and our hosting provider Supabase is a US company that may give support staff and sub-processors outside the EU limited access. These transfers are protected by the EU Commission's standard contractual clauses and, where the provider is certified, the EU–US Data Privacy Framework.</p>
 
-  <h2>6. Portraits and revelation cards</h2>
-  <p>Portraits are stored in private file storage that only you can reach through the app. To show a portrait, the app gets a link that stops working after an hour. A portrait is made only from your god's appearance and contains nothing about you.</p>
+  <h2 id="portraits">6. Portraits and revelation cards</h2>
+  <p>Portraits are stored in private file storage, in a folder that belongs to your account. To show a portrait, the app gets a link that stops working after an hour. A portrait is made only from your god's appearance and contains nothing about you.</p>
   <p>A revelation card is made on your phone. It leaves your phone only if you share it yourself through your phone's share sheet. A revelation based on a candle you lit cannot be shared.</p>
 
-  <h2>7. How long we keep it</h2>
+  <h2 id="retention">7. How long we keep it</h2>
   <ul>
-    <li>Your account and everything you create: until you delete it, or delete your account.</li>
-    <li>Candles: 7 days after they were lit.</li>
-    <li>Memory notes: until you delete them, switch memory off, or delete the god or your account.</li>
-    <li>When you delete your account in the app, your account, gods, conversations, candles, revelations, scripture, memory notes, portraits, usage counts and subscription records are deleted. Copies may remain in our hosting provider's encrypted backups for a short period before they are overwritten.</li>
+    <li><strong>Your account and what you create:</strong> as long as you have the account. In the app you can delete memory notes, scripture verses and your whole account. Gods and conversations are deleted together with your account, or when you ask us.</li>
+    <li><strong>Candles:</strong> a candle burns for 7 days and is deleted within about a day after that. A revelation your god based on a candle is kept like other revelations, and may reflect what you lit the candle for.</li>
+    <li><strong>Memory notes:</strong> until you delete them, switch memory off, or delete your account.</li>
+    <li><strong>When you delete your account</strong>, we delete your account, gods, conversations, crisis markers, candles, revelations, scripture, memory notes, portraits, usage counts and subscription status. Copies may remain in our hosting provider's encrypted backups for a short period before they are overwritten.</li>
+    <li><strong>Subscription event log:</strong> the purchase events the stores send us are kept after you delete your account, linked only to the random account ID, for as long as they may be needed to handle a dispute or refund. RevenueCat keeps its own record of your purchases under its terms.</li>
+    <li><strong>Technical logs</strong> are kept for a short period and then deleted.</li>
     <li>Our AI providers may keep the requests we send them for a limited period under their own terms, for example to detect abuse, and then delete them.</li>
   </ul>
 
-  <h2>8. Your rights</h2>
-  <p>You have the right to access your personal data, to have it corrected or deleted, to restrict or object to its processing, to data portability, and to withdraw consent at any time. You can see and delete most of your data directly in the app. For anything else, email <a href="mailto:hello@omniwise.se">hello@omniwise.se</a>; we answer within one month.</p>
+  <h2 id="delete">8. Your rights, and deleting your account</h2>
+  <p>You have the right to access your personal data, to have it corrected or deleted, to restrict or object to its processing, to data portability, and to withdraw consent at any time.</p>
+  <p><strong>To delete your account and all its data</strong>, open your profile in the app and choose to delete your account. If you no longer have the app, email <a href="mailto:hello@omniwise.se">hello@omniwise.se</a> from the address you signed up with and ask us to delete your account; we do it within one month. You can also email us to have a single god and everything that belongs to it deleted, or for any other request. Deleting your account does not cancel a subscription: cancel it in the App Store or Google Play.</p>
   <p>If you think we handle your data wrongly, you can complain to the Swedish Authority for Privacy Protection (IMY), <a href="https://www.imy.se">imy.se</a>, or to the data protection authority where you live.</p>
 
-  <h2>9. Children</h2>
+  <h2 id="children">9. Children</h2>
   <p>The app is not intended for children under 13, and we do not knowingly collect data from them. Where the law of your country sets a higher age for consenting to online services, you need to be at least that age or have a parent's permission. If you believe a child has given us personal data, contact us and we will delete it.</p>
 
-  <h2>10. Security</h2>
+  <h2 id="security">10. Security</h2>
   <p>Data is encrypted in transit and stored with access rules so that each user can only reach their own data. Only our server functions can call the AI providers, and our keys for them never leave our servers.</p>
 
-  <h2>11. Changes to this policy</h2>
+  <h2 id="changes">11. Changes to this policy</h2>
   <p>If we change this policy, we update the date at the top. If a change affects what is sent to our AI providers, the app will ask for your consent again before your god speaks.</p>
-
-  <footer>
-    <p>OmniWise AB · Hagagatan 16, 566 32 Habo, Sweden · <a href="mailto:hello@omniwise.se">hello@omniwise.se</a></p>
-    <p><a href="/your-own-god/terms">Terms of Use</a></p>
-  </footer>
 </main>
+<footer>
+  <p>OmniWise AB · Hagagatan 16, 566 32 Habo, Sweden · <a href="mailto:hello@omniwise.se">hello@omniwise.se</a></p>
+  <p><a href="/your-own-god/terms">Terms of Use</a></p>
+</footer>
 </body>
 </html>
