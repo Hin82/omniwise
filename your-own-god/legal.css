@@ -44,6 +44,6 @@ footer { max-width: 42rem; margin: 3rem auto 0; padding-bottom: 4rem; padding-le
   thead { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
   td { border-bottom: none; padding: 0.15rem 0; }
   tr { border-bottom: 1px solid var(--rule); padding: 0.5rem 0; }
-  td::before { content: attr(data-label) ": "; font: 600 0.75rem/1.4 system-ui, -apple-system, sans-serif; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); display: block; }
+  td::before { content: attr(data-label) ": "; content: attr(data-label) ": " / ""; font: 600 0.75rem/1.4 system-ui, -apple-system, sans-serif; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); display: block; }
   td:first-child { font-weight: bold; }
 }
